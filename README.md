@@ -52,7 +52,7 @@ My goal is to develop a strong foundation in computer science while building pra
 **Languages & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,git,github,vscode,linux&perline=9" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,linux&perline=5" />
 </p>
 
 **Areas of Interest**
@@ -62,6 +62,8 @@ My goal is to develop a strong foundation in computer science while building pra
   <img src="https://img.shields.io/badge/Machine%20Learning-111827?style=flat-square" />
   <img src="https://img.shields.io/badge/Numerical%20Methods-111827?style=flat-square" />
   <img src="https://img.shields.io/badge/Data%20Science-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQL-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/Dashboards-111827?style=flat-square" />
   <img src="https://img.shields.io/badge/Scientific%20Computing-111827?style=flat-square" />
 </p>
 
@@ -73,13 +75,12 @@ My goal is to develop a strong foundation in computer science while building pra
 
 I use this space to document my progress through practical projects, experiments, and independent learning.
 
-| Project | Description |
-|---|---|
-| Computational Projects | Programming and mathematical problem-solving experiments. |
-| Web Development | Websites and frontend development projects. |
-| AI & Machine Learning | Exploring intelligent systems and data-driven applications. |
+| Project | What it shows | Tech | Live |
+|---|---|---|---|
+| **[Finland Regional Intelligence](https://github.com/TahaZirizer/Finland-Regional-Intelligence)** | Automated pipeline for official Statistics Finland data on all 308 municipalities (1990–2025): API client, data validation, SQLite database and an interactive Streamlit dashboard comparing population growth and unemployment. | Python · pandas · SQL · Streamlit · Plotly · pytest | [Open app](https://finland-regional-intelligence-asghpotmwmzkqpas4gc5tz.streamlit.app/) |
+| **[Numerical Methods Lab](https://github.com/TahaZirizer/numerical-methods-lab)** | Classical numerical algorithms (root finding, ODE solvers, Jacobi iteration, gradient descent, floating-point experiments) with convergence analysis, reproducible experiments and CI. | Python · NumPy · Matplotlib · pytest · GitHub Actions | [Open app](https://numerical-methods-lab.streamlit.app/) |
 
-More projects and experiments coming as I continue learning.
+More projects coming as I keep building.
 
 ---
 

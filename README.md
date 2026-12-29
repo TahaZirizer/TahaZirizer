@@ -84,7 +84,7 @@ More projects coming as I keep building.
 
 ---
 
-
+<img src="assets/giphy.gif" width="400" />
 
 
 

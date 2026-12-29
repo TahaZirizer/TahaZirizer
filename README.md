@@ -84,26 +84,9 @@ More projects coming as I keep building.
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-## `github_telemetry`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TahaZirizer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TahaZirizer&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
-
-</div>
-
-<div align="center">
 
 
-</div>
 
----
-
-<!-- ================= ACTIVITY ================= -->
 
 
 

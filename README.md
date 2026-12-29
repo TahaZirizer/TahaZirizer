@@ -98,7 +98,6 @@ More projects coming as I keep building.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=TahaZirizer&theme=tokyonight&hide_border=true&background=00000000" />
 
 </div>
 
